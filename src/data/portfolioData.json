@@ -1,0 +1,365 @@
+{
+  "profile": {
+    "name": "Ahmad Mulyana",
+    "role": "Full-Stack Web Developer & Technical PM",
+    "headline": "Membangun aplikasi web yang skalabel, rapi, dan siap pakai untuk kebutuhan bisnis.",
+    "subheadline": "Berpengalaman menangani proyek klien secara end-to-end sekaligus memimpin tim pengembangan aplikasi web berarsitektur modern (Laravel, MERN/PERN).",
+    "location": "Bandung, Indonesia",
+    "availability": "Tersedia untuk proyek freelance & peluang kolaborasi teknis",
+    "email": "ahmadsuhendarto@gmail.com",
+    "github": "https://github.com/Ahmad-Mulyana",
+    "linkedin": "https://www.linkedin.com/in/ahmad-mulyana-78b617287/",
+    "cvUrl": null
+  },
+  "services": [
+    {
+      "title": "Sistem Informasi & Web Custom",
+      "description": "Digitalisasi operasional bisnis seperti akuntansi, absensi pegawai, inventaris gudang, hingga sistem POS yang disesuaikan dengan alur kerja perusahaan."
+    },
+    {
+      "title": "Full-Stack Web Application",
+      "description": "Pengembangan aplikasi web modern dengan arsitektur monolitik rapi (Laravel/TALL) maupun decoupled REST API (React + Node.js)."
+    },
+    {
+      "title": "Website Profil & CMS",
+      "description": "Pembuatan website blog, jurnal online, dan landing page yang cepat, responsif di mobile, serta mudah dikelola secara mandiri."
+    }
+  ],
+  "techStack": {
+    "Frontend": [
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "Alpine.js",
+      "Livewire",
+      "Bootstrap 5",
+      "Sass",
+      "Vite"
+    ],
+    "Backend": [
+      "Laravel",
+      "Node.js",
+      "Express.js",
+      "CodeIgniter 3",
+      "PHP",
+      "REST API"
+    ],
+    "Database": [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB"
+    ],
+    "Tools & DevOps": [
+      "Git & GitHub",
+      "Docker",
+      "GitHub Actions",
+      "WordPress",
+      "mPDF",
+      "DataTables Server-Side"
+    ]
+  },
+  "projects": [
+    {
+      "id": "sppg-accounting",
+      "title": "Sistem Akuntansi Digital SPPG (MBG)",
+      "category": "Client Work",
+      "status": "Completed",
+      "featured": true,
+      "isNda": true,
+      "role": "Full-Stack Developer (Solo)",
+      "summary": "Digitalisasi sistem pencatatan dan pelaporan akuntansi operasional berdasarkan regulasi SK Nomor 244 Tahun 2025.",
+      "problem": "Proses pencatatan keuangan dan penyusunan laporan masih dilakukan manual sehingga rentan selisih perhitungan dan memakan waktu saat rekapitulasi berkala.",
+      "solution": "Membangun aplikasi web akuntansi khusus yang menyelaraskan struktur pencatatan dan format pelaporan secara langsung dengan ketentuan SK Nomor 244 Tahun 2025.",
+      "highlights": [
+        "Alur pencatatan keuangan terstruktur sesuai standar regulasi terkait",
+        "Antarmuka responsif dan ringan menggunakan Laravel, Tailwind CSS, dan Alpine.js",
+        "Dibangun secara end-to-end dari perancangan basis data hingga implementasi"
+      ],
+      "techStack": [
+        "Laravel",
+        "Tailwind CSS",
+        "Alpine.js",
+        "PHP",
+        "MySQL"
+      ],
+      "repos": [],
+      "liveUrl": null,
+      "image": "/images/projects/sppg-preview.png"
+    },
+    {
+      "id": "sistem-absensi-digital",
+      "title": "Sistem Absensi & Manajemen Pegawai",
+      "category": "Client Work",
+      "status": "Completed",
+      "featured": true,
+      "isNda": true,
+      "role": "Full-Stack Developer (Solo)",
+      "summary": "Aplikasi web absensi dan pemantauan data pegawai dengan pemisahan hak akses admin-pegawai serta ekspor rekap laporan otomatis.",
+      "problem": "Pencatatan kehadiran pegawai dan pembuatan rekap bulanan memakan banyak waktu serta menyulitkan admin saat memfilter data kehadiran dalam jumlah besar.",
+      "solution": "Merancang sistem absensi berbasis web dengan Role-Based Access Control, pemrosesan tabel data sisi server (server-side) agar tetap cepat, serta generator laporan PDF otomatis.",
+      "highlights": [
+        "Pemisahan hak akses yang jelas antara Administrator dan Pegawai",
+        "Optimasi tampilan data besar dengan Server-Side DataTables dan AJAX",
+        "Ekspor laporan rekapitulasi absensi otomatis ke format PDF menggunakan mPDF"
+      ],
+      "techStack": [
+        "CodeIgniter 3",
+        "MySQL",
+        "Bootstrap 4",
+        "jQuery",
+        "AJAX",
+        "DataTables",
+        "mPDF"
+      ],
+      "repos": [],
+      "liveUrl": null,
+      "image": "/images/projects/absensi-preview.png"
+    },
+    {
+      "id": "toko-pojok-pos",
+      "title": "Toko Pojok — POS & Inventaris Gudang",
+      "category": "Team Project",
+      "status": "Completed",
+      "featured": true,
+      "isNda": false,
+      "role": "Project Manager & Lead Developer",
+      "summary": "Sistem Point of Sale (kasir) dan manajemen stok gudang untuk operasional toko grosir dengan arsitektur frontend dan backend terpisah.",
+      "problem": "Toko grosir membutuhkan pencatatan transaksi kasir yang langsung tersinkronisasi dengan stok gudang secara real-time untuk mencegah selisih barang.",
+      "solution": "Memimpin tim pengembangan membangun sistem POS dan inventaris berbasis PERN Stack dengan pemisahan layanan REST API backend dan antarmuka React frontend.",
+      "highlights": [
+        "Arsitektur decoupled (Frontend & Backend terpisah) untuk kemudahan pengembangan",
+        "Sinkronisasi transaksi kasir dengan pembaruan stok inventaris gudang",
+        "Mengelola pembagian tugas tim, integrasi API, dan standar kualitas kode"
+      ],
+      "techStack": [
+        "PostgreSQL",
+        "Express.js",
+        "React.js",
+        "Node.js"
+      ],
+      "repos": [
+        {
+          "label": "Frontend Repo",
+          "url": "https://github.com/MuhammadFauzi27/grosir-pojok-fe"
+        },
+        {
+          "label": "Backend Repo",
+          "url": "https://github.com/MuhammadFauzi27/grosir-pojok-be"
+        }
+      ],
+      "liveUrl": null,
+      "image": "/images/projects/toko-pojok-preview.png"
+    },
+    {
+      "id": "finefin",
+      "title": "FineFin — Personal Finance & Robo-Advisor",
+      "category": "Team Project",
+      "status": "In Progress",
+      "featured": true,
+      "isNda": false,
+      "role": "Project Manager & Lead Developer",
+      "summary": "Platform manajemen keuangan pribadi dan rekomendasi alokasi investasi otomatis berbasis arsitektur MERN terpisah.",
+      "problem": "Pengguna muda sering kesulitan menggabungkan pencatatan arus kas harian dengan perencanaan strategi investasi yang sesuai profil risiko.",
+      "solution": "Mengembangkan aplikasi web decoupled yang menggabungkan pelacakan transaksi keuangan pribadi dengan modul robo-advisor untuk panduan alokasi aset.",
+      "highlights": [
+        "Arsitektur MERN decoupled antara REST API backend dan SPA frontend",
+        "Menggabungkan pelacakan keuangan harian dengan logika rekomendasi investasi",
+        "Bertanggung jawab atas manajemen sprint, arsitektur proyek, dan pengembangan inti"
+      ],
+      "techStack": [
+        "MongoDB",
+        "Express.js",
+        "React.js",
+        "Node.js"
+      ],
+      "repos": [
+        {
+          "label": "Frontend Repo",
+          "url": "https://github.com/Ahmad-Mulyana/FE-Finefin"
+        },
+        {
+          "label": "Backend Repo",
+          "url": "https://github.com/Ahmad-Mulyana/BE-FineFin"
+        }
+      ],
+      "liveUrl": "https://fe-finefin.vercel.app/login",
+      "image": "/images/projects/finefin-preview.png"
+    },
+    {
+      "id": "webstore-tall",
+      "title": "Webstore — Modular E-Commerce Platform",
+      "category": "Personal Project",
+      "status": "Completed",
+      "featured": true,
+      "isNda": false,
+      "role": "Full-Stack Developer (Solo)",
+      "summary": "Aplikasi toko daring berskala lanjut berbasis TALL Stack dengan arsitektur modular dan pola event-driven untuk kebutuhan ritel modern.",
+      "problem": "Aplikasi e-commerce konvensional sering menjadi sulit dirawat ketika alur transaksi, notifikasi, dan manajemen produk mulai berkembang kompleks.",
+      "solution": "Membangun platform e-commerce menggunakan Laravel dan Livewire dengan pendekatan arsitektur modular serta event-driven agar komponen tetap terpisah dan reaktif.",
+      "highlights": [
+        "Penerapan arsitektur modular dan pola event-driven di ekosistem Laravel",
+        "Interaksi antarmuka reaktif ala SPA menggunakan Livewire dan Alpine.js",
+        "Dirancang menyesuaikan alur transaksi ritel modern di Indonesia"
+      ],
+      "techStack": [
+        "Laravel",
+        "Livewire",
+        "Alpine.js",
+        "Tailwind CSS",
+        "PHP"
+      ],
+      "repos": [
+        {
+          "label": "GitHub Repo",
+          "url": "https://github.com/Ahmad-Mulyana/webstore"
+        }
+      ],
+      "liveUrl": null,
+      "image": "/images/projects/webstore-preview.png"
+    },
+    {
+      "id": "otofix",
+      "title": "OtoFix — Manajemen Operasional Bengkel",
+      "category": "Team Project",
+      "status": "In Progress",
+      "featured": false,
+      "isNda": false,
+      "role": "Project Manager & Lead Developer",
+      "summary": "Platform digital manajemen layanan dan pencatatan bengkel sepeda motor sebagai pengganti nota kertas manual.",
+      "problem": "Bengkel motor konvensional masih bergantung pada nota kertas sehingga riwayat servis pelanggan dan rekap pendapatan sulit dilacak.",
+      "solution": "Mengembangkan sistem operasional terintegrasi berbasis Laravel 11 untuk mengelola antrean servis, pencatatan suku cadang, hingga riwayat transaksi pelanggan.",
+      "highlights": [
+        "Digitalisasi pencatatan servis dari nota kertas menjadi data terpusat",
+        "Dibangun dengan Laravel 11, Bootstrap 5, Sass, dan Vite",
+        "Memimpin koordinasi tim dan pengembangan arsitektur aplikasi"
+      ],
+      "techStack": [
+        "Laravel 11",
+        "PHP",
+        "MySQL",
+        "Bootstrap 5",
+        "Sass",
+        "JavaScript",
+        "Vite"
+      ],
+      "repos": [
+        {
+          "label": "GitHub Repo",
+          "url": "https://github.com/Ahmad-Mulyana/OtoFix"
+        }
+      ],
+      "liveUrl": null,
+      "image": "/images/projects/otofix-preview.png"
+    },
+    {
+      "id": "satu-ternak",
+      "title": "Satu Ternak — Marketplace Peternakan",
+      "category": "Team Project",
+      "status": "Completed",
+      "featured": false,
+      "isNda": false,
+      "role": "Project Manager & Lead Developer",
+      "summary": "Platform marketplace berbasis web khusus jual beli hewan ternak dan produk hasil peternakan.",
+      "problem": "Transaksi hewan ternak dan produk peternakan masih didominasi saluran konvensional dengan jangkauan pasar yang terbatas.",
+      "solution": "Membangun katalog dan alur marketplace terstruktur menggunakan PHP dan Tailwind CSS untuk mempertemukan peternak dengan pembeli secara langsung.",
+      "highlights": [
+        "Katalog khusus produk peternakan dan hewan ternak dengan antarmuka bersih",
+        "Pengelolaan proyek tim mulai dari perancangan fitur hingga integrasi kode"
+      ],
+      "techStack": [
+        "PHP",
+        "Tailwind CSS",
+        "HTML",
+        "MySQL"
+      ],
+      "repos": [
+        {
+          "label": "GitHub Repo",
+          "url": "https://github.com/Yanzzky/sobat-ternak"
+        }
+      ],
+      "liveUrl": null,
+      "image": "/images/projects/satu-ternak-preview.png"
+    },
+    {
+      "id": "web-jurnal-online",
+      "title": "Portal Jurnal Online Akademik",
+      "category": "Client Work",
+      "status": "Completed",
+      "featured": false,
+      "isNda": true,
+      "role": "Full-Stack Developer (Solo)",
+      "summary": "Website publikasi blog dan jurnal online yang dirancang sebagai sumber referensi bacaan bagi mahasiswa.",
+      "problem": "Klien membutuhkan media publikasi artikel referensi yang mudah dikelola tanpa ketergantungan teknis saat mengunggah tulisan baru.",
+      "solution": "Membangun dan mengonfigurasi portal publikasi berbasis WordPress dengan struktur navigasi bacaan yang rapi dan nyaman dibaca di berbagai perangkat.",
+      "highlights": [
+        "Pengelolaan konten mandiri yang mudah digunakan oleh penulis non-teknis",
+        "Struktur kategori artikel yang terorganisir untuk referensi mahasiswa"
+      ],
+      "techStack": [
+        "WordPress",
+        "CMS"
+      ],
+      "repos": [],
+      "liveUrl": null,
+      "image": "/images/projects/jurnal-preview.png"
+    },
+    {
+      "id": "notes-app-fullstack",
+      "title": "Notes App — Full-Stack REST API & Next.js",
+      "category": "Certification",
+      "status": "Completed",
+      "featured": false,
+      "isNda": false,
+      "role": "Full-Stack Developer (Solo)",
+      "summary": "Aplikasi manajemen catatan dengan REST API Node.js, antarmuka Next.js, serta konfigurasi container Docker dan CI workflow.",
+      "problem": "Membangun aplikasi CRUD full-stack yang terpisah antara layanan API dan antarmuka pengguna dengan standar build yang konsisten.",
+      "solution": "Mengimplementasikan backend REST API menggunakan Node.js dan frontend Next.js lengkap dengan Dockerfile serta GitHub Actions untuk otomasi build image.",
+      "highlights": [
+        "Pemisahan layanan REST API backend dan antarmuka Next.js",
+        "Dilengkapi konfigurasi Dockerfile dan GitHub Actions CI workflow"
+      ],
+      "techStack": [
+        "Next.js",
+        "Node.js",
+        "REST API",
+        "SCSS",
+        "Docker",
+        "GitHub Actions"
+      ],
+      "repos": [],
+      "liveUrl": null,
+      "image": "/images/projects/notes-app-preview.png"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Junior Web Developer (Pengembang Web Pratama)",
+      "issuer": "BNSP — LSP Informatika",
+      "period": "Okt 2024 – Okt 2027",
+      "credentialUrl": null,
+      "note": "Sertifikasi kompetensi nasional meliputi implementasi UI, pemrograman terstruktur, pengelolaan kode sesuai best practices, dan integrasi komponen/library."
+    },
+    {
+      "name": "Belajar Fundamental Front-End Web Development",
+      "issuer": "Dicoding Indonesia (Google Developers ATP)",
+      "period": "Sep 2025 – Sep 2028",
+      "credentialUrl": "https://www.dicoding.com/certificates/GRX5J9OLKX0M",
+      "note": "80 jam pembelajaran & 2 proyek akhir: CSS Grid, Web Components, NPM, Webpack module bundler, dan konsumsi REST API secara asynchronous."
+    },
+    {
+      "name": "Belajar Dasar Cloud dan Gen AI di AWS",
+      "issuer": "Dicoding Indonesia (AWS)",
+      "period": "Okt 2025 – Okt 2028",
+      "credentialUrl": "https://www.dicoding.com/certificates/ERZR22QM2PYV",
+      "note": "Arsitektur komputasi awan AWS (EC2, S3, IAM, jaringan, keamanan, Well-Architected Framework) serta dasar Generative AI."
+    },
+    {
+      "name": "Teknik Komputer dan Jaringan (KKNI Level II)",
+      "issuer": "BNSP — LSP SMK Telkom Bandung",
+      "period": "Mei 2024 – Mei 2027",
+      "credentialUrl": null,
+      "note": "Sertifikasi kompetensi nasional mencakup perancangan topologi, pengalamatan jaringan, konfigurasi routing & switch, serta keamanan akses jaringan."
+    }
+  ]
+}
